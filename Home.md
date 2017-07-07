@@ -19,3 +19,9 @@ Welcome to the githubinstall wiki!
 
 - http://www.cnblogs.com/tgzhu/p/5771752.html
 - http://www.r-ohjelmointi.org/?p=2896
+
+## Reverse Imports 
+
+- [RDocumentation: Integrate R with 'RDocumentation.org'](https://cran.r-project.org/package=RDocumentation)
+- [automagic: Automagically Document and Install Packages Necessary to Run R Code](https://cran.r-project.org/package=automagic)
+- [yearn: Use and if Needed Install Packages from CRAN, BioConductor, CRAN Archive, and GitHub](https://cran.r-project.org/package=yearn)
