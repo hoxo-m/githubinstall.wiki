@@ -9,6 +9,7 @@ Welcome to the githubinstall wiki!
 - http://www.komala.in/2016/09/working-with-packages-in-r.html
 - http://www.stat.ncsu.edu/people/bloomfield/courses/st435-535/slides/Montgomery-ch06-sec02-02.pdf
 - https://pavandatascience.wordpress.com/2016/06/02/blog-post-title/
+- https://www.computerworld.com/article/2921176/business-intelligence/great-r-packages-for-data-import-wrangling-visualization.html
 
 ## Japanese
 
